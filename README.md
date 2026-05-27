@@ -1,1 +1,1 @@
-# the-nonochromic-puzzle
+# the-monochromic-puzzle
